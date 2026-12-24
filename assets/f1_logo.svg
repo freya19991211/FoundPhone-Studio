@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <clipPath id="fClip"><rect x="0" y="0" width="160" height="160"/></clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="160" height="160" fill="#0b0b0d"/>
+    <!-- 红色速度斜纹 -->
+    <g fill="#e10600">
+      <polygon points="20,118 92,42 104,42 32,118"/>
+      <polygon points="44,118 116,42 124,42 52,118"/>
+      <polygon points="68,118 140,42 146,42 74,118"/>
+    </g>
+    <!-- 白色 F -->
+    <path fill="#ffffff" d="M34 38h44v13H49v16h24v13H49v26H34z"/>
+    <!-- 白色 1 -->
+    <path fill="#ffffff" d="M96 38h15l12 10v68h-15V58l-12-8z"/>
+    <!-- 底部红条 -->
+    <rect x="0" y="132" width="160" height="8" fill="#e10600"/>
+  </g>
+</svg>
