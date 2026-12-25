@@ -4150,7 +4150,7 @@
           "role": "mail",
           "from": "trackops@lemans-circuit.fr"
         },
-        "time": "2026-12-25 22:00",
+        "time": "2026-12-25 23:12",
         "sender": "trackops@lemans-circuit.fr",
         "avatar": "",
         "kind": "text",
@@ -13407,7 +13407,7 @@
         {
           "type": "time",
           "key": "",
-          "value": "22:00"
+          "value": "23:00"
         },
         {
           "type": "unlock",
@@ -16393,6 +16393,11 @@
           "type": "unlock",
           "key": "xmas-x-333-ending",
           "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "X:333今天复合了吗：家人们有感觉吗！？"
         }
       ],
       "next": [
